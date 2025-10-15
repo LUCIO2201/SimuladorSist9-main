@@ -1,0 +1,133 @@
+
+.root {
+    -fx-background-color: #2e2e2e;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* Etiquetas */
+.label {
+    -fx-text-fill: #e0e0e0; /* Texto gris muy claro, bien visible */
+}
+
+/* Botones */
+.button {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+}
+.button:hover {
+    -fx-background-color: #0056b3;
+}
+
+
+/* Campos de texto, áreas de texto, spinners, combobox */
+.text-field, .text-area, .spinner .text-field, .combo-box {
+    -fx-background-color: #3c3f41;
+    -fx-text-fill: #000000;
+    -fx-border-color: #555555;
+    -fx-border-radius: 5px;
+    -fx-background-insets: 0;
+}
+
+/* ScrollPanes */
+.scroll-pane {
+    -fx-background-color: #2e2e2e;
+    -fx-border-color: #555555;
+    -fx-border-radius: 5px;
+}
+.scroll-pane .viewport {
+    -fx-background-color: #3c3f41;
+}
+.scroll-pane .scroll-bar {
+    -fx-base: #555555;
+    -fx-background: #3c3f41;
+}
+
+/* --- Estilos para TableView --- */
+
+.table-view {
+    -fx-background-color: #f4f4f4; /* Un gris muy claro de fondo */
+    -fx-border-color: #cccccc;      /* Borde gris */
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e0e0e0;
+    -fx-border-insets: 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #212121;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #000000;
+    -fx-border-color: transparent; /* Sin borde entre celdas */
+    -fx-padding: 5px;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #f4f4f4;
+}
+
+.table-view .table-row-cell.executing-row {
+    -fx-background-color: #cce5ff;
+}
+
+.table-view .table-row-cell.executing-row .table-cell {
+    -fx-text-fill: #004085;
+    -fx-font-weight: bold;
+}
+/* GridPane del Gantt */
+.grid-pane {
+    -fx-background-color: #3c3f41;
+    -fx-border-color: #555555;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 5px;
+}
+.grid-pane .label {
+    -fx-alignment: center;
+    -fx-text-fill: #000000;
+}
+
+/* TitledPane */
+.titled-pane > .title {
+    -fx-background-color: #4a4a4a;
+    -fx-text-fill: #e0e0e0;
+    -fx-font-weight: bold;
+}
+.titled-pane > .content {
+    -fx-background-color: #3c3f41;
+}
+
+/* Etiquetas de los bloques del Gantt */
+.gantt-block-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #1c1c1c; /* Texto oscuro para contrastar con los bloques de colores brillantes */
+    -fx-font-weight: bold;
+    -fx-padding: 2px 5px;
+}
+
+/* ComboBox */
+.combo-box .list-cell {
+    -fx-background-color: #3c3f41;
+    -fx-text-fill: #f5f5f5;
+}
+.combo-box .list-cell:hover {
+    -fx-background-color: #007bff;
+}
+.combo-box .arrow-button {
+    -fx-background-color: #555555;
+}
+.combo-box .arrow-button .arrow {
+    -fx-background-color: #f5f5f5;
+}
